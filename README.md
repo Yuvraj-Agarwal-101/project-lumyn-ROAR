@@ -4,6 +4,10 @@ Controller developed by Yuvraj Agarwal and Sidhant Jha.
 
 Autonomous controller for UC Berkeley's Fall 2026 Simulation Racing Series. The controller blends Stanley and Pure Pursuit and tracks a fixed speed profile with corner-specific steering, lateral acceleration, and braking settings.
 
+## Demo
+
+[Download the ROAR simulator demo (MOV, 188 MiB)](https://github.com/Yuvraj-Agarwal-101/project-lumyn-ROAR/releases/download/roar-demo/ROAR_demo.mov)
+
 ## Setup and evaluation
 
 Use Berkeley Monza v1.1 with the CARLA 0.9.12 Python client and the official ROAR_PY interface and CARLA implementation. The competition installation guide uses Python 3.8. [ROAR competition instructions](https://roar.berkeley.edu/simulation-racing/) · [Installation guide](https://roar.gitbook.io/roar-competition-documentation/installation)
