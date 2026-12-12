@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "sources": [
+    {
+      "run": "run-20261116T201927.404778Z-d0c0a1",
+      "outcome": {
+        "laps_requested": 1,
+        "completed": true,
+        "official_result": {
+          "elapsed_time": 164.10000000000565
+        },
+        "agent": "ROAR_Competition/competition_code/submission.py",
+        "server": "0.9.12-dirty",
+        "map": "Monza",
+        "status": "completed",
+        "collisions": 0
+      },
+      "submission_sha256": "67e6d0546add3e58355cbaf8be2e14d6e32fa39eb9763892de3105d07ed18d83"
+    },
+    {
+      "run": "run-20261116T202117.588387Z-4f1487",
+      "outcome": {
+        "laps_requested": 1,
+        "completed": true,
+        "official_result": {
+          "elapsed_time": 164.1000000000373
+        },
+        "agent": "ROAR_Competition/competition_code/submission.py",
+        "server": "0.9.12-dirty",
+        "map": "Monza",
+        "status": "completed",
+        "collisions": 0
+      },
+      "submission_sha256": "67e6d0546add3e58355cbaf8be2e14d6e32fa39eb9763892de3105d07ed18d83"
+    }
+  ],
+  "speed_knots_mps": [
+    7.5,
+    12.5,
+    17.5,
+    22.5,
+    27.5,
+    32.5,
+    37.5,
+    42.5,
+    47.5,
+    52.5,
+    57.5
+  ],
+  "observed_acceleration_mps2": [
+    4.136255282964708,
+    3.9894711500905276,
+    3.8052171012362073,
+    3.6176737907915917,
+    3.4175274503819386,
+    3.2275217019343536,
+    3.047613692163453,
+    2.8147544995947857,
+    2.6048426103006377,
+    2.38668554967601,
+    2.2054274386297013
+  ],
+  "sample_counts": [
+    46,
+    50,
+    52,
+    54,
+    51,
+    169,
+    162,
+    100,
+    173,
+    119,
+    94
+  ],
+  "estimator": "20th percentile of sustained nearly straight full-throttle observations; nonincreasing regularization.",
+  "scope": "Observed net acceleration, not tire forces. Flat endpoint extrapolation outside observed speeds. Planner applies an additional 0.9 scale.",
+  "braking_calibration": "No nonzero brake commands in baseline. Retain configured assumed braking_deceleration/braking_distance_gain; not measured.",
+  "lateral_calibration": "Retain configured lateral acceleration assumption; observed peaks do not certify maximum grip."
+}

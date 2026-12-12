@@ -1,0 +1,14 @@
+Team: project lumyn
+
+Controller developed by Yuvraj Agarwal and Sidhant Jha.
+
+Use the standard ROAR competition environment with Python 3.8, CARLA 0.9.12,
+and Berkeley Monza v1.1. This submission needs no additional packages.
+
+Start the simulator on port 2000. From this repository root, run:
+
+    cd competition_code
+    python competition_runner.py
+
+Keep racing_lines/monza.npz, speed_model.json, and steering_model.json in the
+repository at their supplied paths. The controller loads them automatically.

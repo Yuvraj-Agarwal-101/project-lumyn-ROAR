@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "model_type": "static_carla_wheel_angle_curve",
+  "vehicle_type": "vehicle.tesla.model3",
+  "speed_unit": "kmh",
+  "maximum_front_wheel_angle_deg": 69.99999237060547,
+  "steering_curve": [
+    [
+      0.0,
+      1.0
+    ],
+    [
+      20.0,
+      0.8999999761581421
+    ],
+    [
+      60.0,
+      0.800000011920929
+    ],
+    [
+      120.0,
+      0.699999988079071
+    ]
+  ],
+  "command_sign": "positive_right",
+  "internal_angle_sign": "positive_left",
+  "validation": {
+    "accepted_samples": 547,
+    "wheel_angle_rmse_deg": 0.0016351379886204735,
+    "alternative_mps_interpretation_rmse_deg": 0.08034951035933373,
+    "speed_min_mps": 5.356895663963364,
+    "speed_max_mps": 59.50678781961959,
+    "max_observed_abs_command": 0.022427022457122803,
+    "max_observed_abs_wheel_angle_deg": 1.1132165789604187
+  },
+  "dynamic_yaw_model_identified": false,
+  "actuator_lag_identified": false,
+  "limitations": [
+    "Validates small-angle actuator scaling, not tire grip or high-speed path-following stability.",
+    "Curve endpoints clamp as configured; no fitted speed dependence beyond the vehicle physics curve.",
+    "Existing steering gains may already partly compensate the previous conversion; validate before retuning or changing controller mode."
+  ],
+  "sources": [
+    {
+      "directory": "runs/calibration/calibration-20261211T053023Z-1a101d",
+      "metadata_sha256": "c7047098ad64b43fd82e90207a8d0d979dbae6f892bbb8eb9515d4f162b6f7be",
+      "samples_sha256": "13a7f6a03c3a76cbf760830e3c0b9eba5178a989c687a8ed0744206f08f54e09",
+      "accepted_samples": 37
+    },
+    {
+      "directory": "runs/calibration/calibration-20261211T053249Z-87413b",
+      "metadata_sha256": "68511a868423c96165e454d52a3e450eaf2b1c4c58949aaac848dc8064309c7d",
+      "samples_sha256": "b233044d28e545d9f7ceb6fe6117180f1e0b5a7ac5adc604e3aee35c08a03086",
+      "accepted_samples": 510
+    }
+  ]
+}
